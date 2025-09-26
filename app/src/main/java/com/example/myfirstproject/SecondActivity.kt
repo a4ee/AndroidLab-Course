@@ -38,7 +38,10 @@ class SecondActivity : ComponentActivity() {
                 ){Text(stringResource(R.string.button_1))}
                     Button(onClick = {
                         val intent = Intent(context, ThirdActivity::class.java)
-                        intent.addFlags(Intent.FLAG_ACTIVITY_REORDER_TO_FRONT)
+                        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                        if (message.isNotBlank() && (message != "Экран 2")) {
+                            intent.putExtra("message", message)
+                        }
                         context.startActivity(intent)
                     }) {Text(stringResource(R.string.button_3)) }
                 }
