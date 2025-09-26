@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">MyFirstProject</string>
+    <string name="button_3">Переход на 3</string>
+    <string name="button_2">Переход на 2</string>
+    <string name="button_1">Переход на 1</string>
+    <string name="screen_2">Экран 2</string>
+    <string name="screen_3">Экран 3</string>
+    <string name="next">Дальше</string>
+    <string name="back">Назад</string>
 </resources>
