@@ -7,4 +7,27 @@
     <string name="screen_3">Экран 3</string>
     <string name="next">Дальше</string>
     <string name="back">Назад</string>
+
+
+    <string name="post_button">Войти</string>
+    <string name="to_third_screen">Создать новую заметку</string>
+    <string name="create_post_button">"Создать заметку"</string>
+
+    <string name="empty_post">Пока нет заметок</string>
+
+    <string name="blank">Email пустой</string>
+    <string name="empty_password">Пустой пароль</string>
+    <string name="short_password">Длина пароля должна быть не менее 8 символов</string>
+    <string name="email_format">Формат email неправильный</string>
+
+    <string name="visibility">Показать пароль</string>
+    <string name="visibilityoff">Скрыть пароль</string>
+
+    <string name="create_post">Создай свою новую заметку</string>
+    <string name="title">Заголовок</string>
+    <string name="content">Содержимое</string>
+
+    <string name="password">Пароль</string>
+    <string name="email">Emаil</string>
+
 </resources>
