@@ -1,10 +1,78 @@
 <resources>
-    <string name="app_name">MyFirstProject</string>
-    <string name="button_3">Переход на 3</string>
-    <string name="button_2">Переход на 2</string>
-    <string name="button_1">Переход на 1</string>
-    <string name="screen_2">Экран 2</string>
-    <string name="screen_3">Экран 3</string>
-    <string name="next">Дальше</string>
-    <string name="back">Назад</string>
+    <string name="app_name">AndroidProject\n</string>
+
+
+
+    <string name="key_text_reply">reply_text</string>
+    <string name="key_notification_id">notification_id</string>
+
+    <string name="key_title">key_title</string>
+    <string name="key_content">key_content</string>
+
+
+    <string name="type_reply">Введите свой ответ</string>
+    <string name="reply">Ответить</string>
+
+
+
+
+
+
+    <string name="channel_min_id">min_priority</string>
+    <string name="channel_low_id">low_priority</string>
+    <string name="channel_default_id">default_priority</string>
+    <string name="channel_high_id">high_priority</string>
+
+    <string name="channel_low_priority">Low Priority</string>
+    <string name="channel_min_priority">Min Priority</string>
+    <string name="channel_default_priority">Default Priority</string>
+    <string name="channel_high_priority">High Priority</string>
+
+    <string name="empty_title">Заголовок не может быть пустым</string>
+    <string name="notification_settings">Настройка уведомлений</string>
+    <string name="title_label">Заголовок</string>
+    <string name="content_label">Содержание</string>
+    <string name="notification_priority">Приоритет уведомлений</string>
+
+    <string name="reply_action">Добавить кнопку ответа</string>
+    <string name="open_app">Открывать приложение по нажатию</string>
+    <string name="expandable_text">Раскрывать длинный текст</string>
+    <string name="create_notification">Создать уведомление</string>
+
+
+    <string name="is_create_notification">Уведомление было создано ID: </string>
+    <string name="enter_title">Пожалуйста, напишите заголовок уведомления</string>
+    <string name="error_create_notification">Ошибка создания уведомления </string>
+
+    <string name="error">Error</string>
+    <string name="not_found">Not found</string>
+    <string name="success">success</string>
+
+    <string name="edit_notification">Редактировать уведомление</string>
+    <string name="notification_id">ID Уведомления</string>
+    <string name="enter_id">Введите ID уведомления</string>
+    <string name="label_new_message">Новое сообщения</string>
+    <string name="update_notification">Обновить уведомление</string>
+    <string name="cancel_all">Закрыть все</string>
+
+
+    <string name="enter_valid_id">Пожалуйста введтите правильный ID и сообщения</string>
+    <string name="update_notification_success">Уведомление успешно обновлено!</string>
+    <string name="notification_not_found">Уведомление не было найдено ID: </string>
+    <string name="error_update">Ошибка обновления уведолмления</string>
+    <string name="all_notification_canceled">Все уведолмения закрыты</string>
+    <string name="canceled_error">Ошибка закрытия уведомлений</string>
+
+    <string name="clear_all_messages">Удалить все сообщения</string>
+    <string name="no_yet">Сообщений пока нет</string>
+    <string name="type_your_message">Введите свое сообщение здесь...</string>
+    <string name="user_message">Сообщение пользователя</string>
+
+    <string name="message_add_success">Сообщение успешно добавлено!</string>
+    <string name="error_add_message">Ошибка добавления уведомления </string>
+    <string name="text_message">Пожалуйста введите сообщения</string>
+    <string name="all_messages_cleared">Все сообщения удалены</string>
+    <string name="error_cleaning_message">Ошибка удаления сообщения </string>
+
+
 </resources>
