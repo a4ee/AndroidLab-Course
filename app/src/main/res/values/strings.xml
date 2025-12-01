@@ -1,10 +1,10 @@
 <resources>
     <string name="app_name">MyFirstProject</string>
-    <string name="button_3">Переход на 3</string>
-    <string name="button_2">Переход на 2</string>
-    <string name="button_1">Переход на 1</string>
-    <string name="screen_2">Экран 2</string>
-    <string name="screen_3">Экран 3</string>
-    <string name="next">Дальше</string>
-    <string name="back">Назад</string>
+    <string name="sequential_run">Последовательный запуск</string>
+    <string name="parallel_run">Паралелльный запуск</string>
+    <string name="courutine_start">Запуск корутины</string>
+    <string name="canceled">Отменить выполнение</string>
+    <string name="lazy_run">Отложенный запуск</string>
+    <string name="canceled_coroutine_count">"Количество отмененных корутин: "</string>
+    <string name="setting_reset">Настройки сброшены!</string>
 </resources>
