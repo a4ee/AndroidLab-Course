@@ -1,10 +1,61 @@
 <resources>
     <string name="app_name">MyFirstProject</string>
-    <string name="button_3">Переход на 3</string>
-    <string name="button_2">Переход на 2</string>
-    <string name="button_1">Переход на 1</string>
-    <string name="screen_2">Экран 2</string>
-    <string name="screen_3">Экран 3</string>
-    <string name="next">Дальше</string>
+    <string name="enter_email">Введите email</string>
+    <string name="enter_password">Введите пароль</string>
+    <string name="password">Password</string>
+    <string name="create_account_button">Зарегистрироваться</string>
+
+    <string name="login_title">Вход</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Пароль</string>
+    <string name="show_password">Показать пароль</string>
+    <string name="login_button">Войти</string>
+    <string name="no_account">Нет аккаунта? Зарегистрируйтесь</string>
+    <string name="fill_all_fields">Заполните все поля</string>
+    <string name="login_error">Ошибка входа</string>
+
+    <string name="registration_title">Регистрация</string>
+    <string name="password_min_length">Пароль должен быть минимум 6 символов</string>
+    <string name="registration_error">Ошибка регистрации</string>
+    <string name="have_account">Уже есть аккаунт? Войдите</string>
+    <string name="user_exists">Пользователь с таким email уже существует</string>
+    <string name="wrong_credentials">Неверный email или пароль</string>
+
+    <string name="my_games">Мои игры</string>
+    <string name="sorting">Сортировка</string>
+    <string name="profile">Профиль</string>
+    <string name="add_game">Добавить игру</string>
+    <string name="no_games">Нет игр. Добавьте первую!</string>
+    <string name="year_label">Год: %d</string>
+    <string name="score_label">Оценка: %d/10</string>
+    <string name="delete">Удалить</string>
+    <string name="sort_default">По умолчанию</string>
+    <string name="sort_by_title">По названию</string>
+    <string name="sort_by_year">По году</string>
+    <string name="sort_by_score">По оценке</string>
+
+    <string name="game_title_label">Название игры</string>
+    <string name="game_year_label">Год выхода</string>
+    <string name="game_score_label">Оценка (1–10)</string>
+    <string name="game_description_label">Описание (опционально)</string>
+    <string name="save">Сохранить</string>
     <string name="back">Назад</string>
+    <string name="enter_game_title">Введите название игры</string>
+    <string name="enter_valid_year">Введите корректный год (1970–2025)</string>
+    <string name="enter_valid_score">Введите оценку от 1 до 10</string>
+
+    <string name="email_title">Email:</string>
+    <string name="logout_button">Выйти</string>
+    <string name="delete_account_button">Удалить аккаунт</string>
+    <string name="delete_account_title">Удаление аккаунта</string>
+    <string name="delete_account_message">Вы уверены, что хотите удалить аккаунт? У вас будет 7 дней для восстановления.</string>
+    <string name="confirm_delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+
+    <string name="account_deleted_title">Аккаунт удалён</string>
+    <string name="account_deleted_message">Ваш аккаунт (%s) был помечен на удаление.</string>
+    <string name="days_left">Осталось дней для восстановления: %d</string>
+    <string name="restore_account">Восстановить аккаунт</string>
+    <string name="delete_permanently">Удалить окончательно</string>
+    <string name="checkmark">✓</string>
 </resources>
