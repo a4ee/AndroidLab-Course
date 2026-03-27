@@ -7,4 +7,11 @@
     <string name="screen_3">Экран 3</string>
     <string name="next">Дальше</string>
     <string name="back">Назад</string>
+    <string name="search_games">Поиск игр</string>
+    <string name="search">Искать</string>
+    <string name="enter_query">Введите запрос и нажмите Искать</string>
+    <string name="no_results">Ничего не найдено</string>
+    <string name="error">Ошибка: %sp</string>
+    <string name="year">Год: %1$d</string>
+    <string name="genre">Жанр: %1$s</string>
 </resources>
