@@ -21,4 +21,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "MyFirstProject"
 include(":app")
- 
