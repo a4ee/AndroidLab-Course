@@ -7,6 +7,8 @@ plugins {
     alias(libs.plugins.ksp)
     alias(libs.plugins.hilt.android)
     id("kotlin-parcelize")
+    alias(libs.plugins.google.services)
+    alias(libs.plugins.firebase.crashlytics)
 }
 
 val apiKey = gradleLocalProperties(rootDir, providers).getProperty("apiKey") ?: ""
@@ -22,7 +24,7 @@ android {
     }
     defaultConfig {
         applicationId = "com.example.myfirstproject"
-        minSdk = 36
+        minSdk = 26
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
@@ -77,4 +79,10 @@ dependencies {
     implementation(libs.androidx.navigation.compose.v277)
     implementation(libs.androidx.hilt.navigation.compose)
     implementation(libs.coil.compose)
+
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.analytics)
+    implementation(libs.firebase.crashlytics)
+    implementation(libs.firebase.messaging)
+
 }
