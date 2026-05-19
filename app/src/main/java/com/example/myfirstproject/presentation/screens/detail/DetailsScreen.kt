@@ -1,4 +1,4 @@
-package com.example.myfirstproject.presentation.screens
+package com.example.myfirstproject.presentation.screens.detail
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
@@ -7,7 +7,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import androidx.hilt.navigation.compose.hiltViewModel
 import coil.compose.AsyncImage
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
@@ -16,16 +15,22 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
+import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.example.myfirstproject.R
-import com.example.myfirstproject.presentation.viewmodel.DetailsCommand
-import com.example.myfirstproject.presentation.viewmodel.DetailsState
-import com.example.myfirstproject.presentation.viewmodel.DetailsViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun DetailsScreen(gameId: Long, onBack: () -> Unit, viewModel: DetailsViewModel = hiltViewModel()) {
+fun DetailsScreen(
+    gameId: Long,
+    onBack: () -> Unit,
+    viewModel: DetailsViewModel = hiltViewModel(
+        creationCallback = {factory: DetailsViewModel.Factory ->
+            factory.create(gameId)
+        }
+    )
+) {
     LaunchedEffect(gameId) {
-        viewModel.onCommand(DetailsCommand.LoadDetails(gameId))
+        viewModel.onCommand(DetailsCommand.LoadDetails)
     }
 
     val state by viewModel.state.collectAsState()

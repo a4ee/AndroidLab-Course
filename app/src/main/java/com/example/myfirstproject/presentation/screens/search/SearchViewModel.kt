@@ -1,4 +1,4 @@
-package com.example.myfirstproject.presentation.viewmodel
+package com.example.myfirstproject.presentation.screens.search
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -10,13 +10,6 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 import javax.inject.Inject
-
-sealed class SearchState {
-    object Idle : SearchState()
-    object Loading : SearchState()
-    data class Success(val games: List<Game>) : SearchState()
-    data class Error(val message: String) : SearchState()
-}
 
 @HiltViewModel
 class SearchViewModel @Inject constructor(

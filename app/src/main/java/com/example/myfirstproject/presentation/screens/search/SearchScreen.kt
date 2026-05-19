@@ -1,4 +1,4 @@
-package com.example.myfirstproject.presentation.screens
+package com.example.myfirstproject.presentation.screens.search
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -20,8 +20,6 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import coil.compose.AsyncImage
 import com.example.myfirstproject.R
 import com.example.myfirstproject.domain.model.Game
-import com.example.myfirstproject.presentation.viewmodel.SearchState
-import com.example.myfirstproject.presentation.viewmodel.SearchViewModel
 
 @Composable
 fun SearchScreen(

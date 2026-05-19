@@ -6,8 +6,8 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
-import com.example.myfirstproject.presentation.screens.DetailsScreen
-import com.example.myfirstproject.presentation.screens.SearchScreen
+import com.example.myfirstproject.presentation.screens.detail.DetailsScreen
+import com.example.myfirstproject.presentation.screens.search.SearchScreen
 
 @Composable
 fun NavGraph() {
