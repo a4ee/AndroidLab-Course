@@ -7,4 +7,15 @@
     <string name="screen_3">Экран 3</string>
     <string name="next">Дальше</string>
     <string name="back">Назад</string>
+    <string name="search_games">Поиск игр</string>
+    <string name="search">Искать</string>
+    <string name="enter_query">Введите запрос и нажмите Искать</string>
+    <string name="no_results">Ничего не найдено</string>
+    <string name="error">Ошибка: %sp</string>
+    <string name="year">Год: %1$d</string>
+    <string name="genre">Жанр: %1$s</string>
+    <string name="onboarding_title">Добро пожаловать!</string>
+    <string name="onboarding_description">Это приложение позволяет вам искать информацию об играх и просматривать подробные описания.</string>
+    <string name="onboarding_details">Основные функции:\n- Поиск игр по названию\n- Просмотр детальной информации\n- Сохранение истории запросов\n- Получение уведомлений</string>
+    <string name="onboarding_continue">Понятно, продолжить</string>
 </resources>

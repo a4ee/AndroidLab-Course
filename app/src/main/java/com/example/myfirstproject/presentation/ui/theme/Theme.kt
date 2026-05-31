@@ -1,6 +1,5 @@
-package com.example.myfirstproject.ui.theme
+package com.example.myfirstproject.presentation.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -12,15 +11,21 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
 
 private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80
+    primary = Blue300,
+    secondary = Blue200,
+    primaryContainer = Blue100,
+    onPrimaryContainer = Dark,
+    background = Gray,
+    onBackground = Black100
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40
+    primary = Blue300,
+    secondary = Blue200,
+    primaryContainer = Blue100,
+    onPrimaryContainer = Dark,
+    background = Gray,
+    onBackground = Black100
 
     /* Other default colors to override
     background = Color(0xFFFFFBFE),
@@ -37,7 +42,7 @@ private val LightColorScheme = lightColorScheme(
 fun MyFirstProjectTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = true,
+    dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
     val colorScheme = when {
